@@ -1,36 +1,13 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# smedja-site
 
-## Getting Started
+Site του Smedja studio. Next.js (App Router) + Tailwind 4 + next-intl, deploy στο Vercel.
 
-First, run the development server:
+- Ελληνικά στο `/`, αγγλικά στο `/en`. Κείμενα: `messages/el.json`, `messages/en.json`.
+- Έργα: `src/content/projects.ts`. Screenshot ανά έργο: `public/work/<slug>.jpg` (16:9 ή 4:3). Χωρίς εικόνα εμφανίζεται τυπογραφικό placeholder.
+- Blog: `src/content/blog/<el|en>/<slug>.mdx` (ίδιο slug και στις δύο γλώσσες).
+- Φόρμα: Formspree. Βάλε `NEXT_PUBLIC_FORMSPREE_ID` στο Vercel (το id από `https://formspree.io/f/<id>`).
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
