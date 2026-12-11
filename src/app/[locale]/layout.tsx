@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[locale]">): Pr
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "meta" });
   return {
-    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://smedja.studio"),
+    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://smedja.gr"),
     title: { default: t("title"), template: "%s · Smedja" },
     description: t("description"),
     alternates: { languages: { el: "/", en: "/en" } },

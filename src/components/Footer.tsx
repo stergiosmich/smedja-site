@@ -2,7 +2,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Logo } from "./Logo";
 
-export const EMAIL = "hello@smedja.studio";
+export const EMAIL = "hello@smedja.gr";
 
 export function Footer() {
   const t = useTranslations();
