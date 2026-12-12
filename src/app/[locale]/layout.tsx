@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
+import { SITE_NAME, SITE_URL } from "@/lib/seo";
 import "../globals.css";
 
 const inter = Inter_Tight({ subsets: ["latin", "greek"], variable: "--font-inter-tight" });
@@ -18,11 +19,17 @@ export async function generateMetadata({ params }: LayoutProps<"/[locale]">): Pr
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "meta" });
   return {
-    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://smedja.gr"),
+    metadataBase: new URL(SITE_URL),
     title: { default: t("title"), template: "%s · Smedja" },
     description: t("description"),
-    alternates: { languages: { el: "/", en: "/en" } },
-    openGraph: { siteName: "Smedja", locale, type: "website" },
+    applicationName: SITE_NAME,
+    authors: [{ name: SITE_NAME, url: SITE_URL }],
+    creator: SITE_NAME,
+    formatDetection: { telephone: false },
+    openGraph: { siteName: SITE_NAME, locale: locale === "el" ? "el_GR" : "en_US", type: "website" },
+    twitter: { card: "summary_large_image" },
+    robots: { index: true, follow: true, googleBot: { "max-image-preview": "large", "max-snippet": -1 } },
+    ...(process.env.GOOGLE_SITE_VERIFICATION && { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } }),
   };
 }
 

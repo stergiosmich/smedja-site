@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
 import { ContactForm } from "@/components/ContactForm";
@@ -6,9 +7,9 @@ import { EMAIL } from "@/components/Footer";
 import { Eyebrow } from "@/components/Grid";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/contact">): Promise<Metadata> {
-  const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "contact" });
-  return { title: t("title"), description: t("lead") };
+  const { locale } = (await params) as { locale: Locale };
+  const t = await getTranslations({ locale, namespace: "meta.contact" });
+  return pageMetadata({ locale, path: "/contact", title: t("title"), description: t("description") });
 }
 
 export default async function Contact({ params }: PageProps<"/[locale]/contact">) {

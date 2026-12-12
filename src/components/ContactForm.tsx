@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useTranslations } from "next-intl";
 
 const FORMSPREE_ID = process.env.NEXT_PUBLIC_FORMSPREE_ID;
-const TYPES = ["website", "eshop", "webapp", "mobile", "other"] as const;
+const TYPES = ["website", "eshop", "webapp", "mobile", "automation", "other"] as const;
 
 export function ContactForm() {
   const t = useTranslations("contact");

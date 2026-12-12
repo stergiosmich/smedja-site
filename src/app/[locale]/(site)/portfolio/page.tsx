@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
 import { projects } from "@/content/projects";
@@ -6,9 +7,9 @@ import { ProjectCard } from "@/components/ProjectCard";
 import { Cta, PageHead } from "@/components/sections";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/portfolio">): Promise<Metadata> {
-  const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "work" });
-  return { title: t("title"), description: t("lead") };
+  const { locale } = (await params) as { locale: Locale };
+  const t = await getTranslations({ locale, namespace: "meta.work" });
+  return pageMetadata({ locale, path: "/portfolio", title: t("title"), description: t("description") });
 }
 
 export default async function Portfolio({ params }: PageProps<"/[locale]/portfolio">) {

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
@@ -6,9 +7,9 @@ import { getPosts } from "@/content/blog";
 import { PageHead } from "@/components/sections";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/blog">): Promise<Metadata> {
-  const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "blog" });
-  return { title: t("title"), description: t("lead") };
+  const { locale } = (await params) as { locale: Locale };
+  const t = await getTranslations({ locale, namespace: "meta.blog" });
+  return pageMetadata({ locale, path: "/blog", title: t("title"), description: t("description") });
 }
 
 export default async function Blog({ params }: PageProps<"/[locale]/blog">) {
