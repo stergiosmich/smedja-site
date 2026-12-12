@@ -5,11 +5,13 @@ type LL = Record<Locale, string[]>;
 
 export type Project = {
   slug: string;
-  no: string;
+  no: string; // derived from the order of visible projects
   name: string;
   url?: string;
   year: string;
   status: "live" | "wip";
+  // Hidden projects are left out of every page until they are ready.
+  hidden?: boolean;
   type: L;
   summary: L;
   challenge: L;
@@ -20,10 +22,9 @@ export type Project = {
 };
 
 // Draft copy written from the public sites. Stergios will review it.
-export const projects: Project[] = [
+const allProjects: Omit<Project, "no">[] = [
   {
     slug: "mones",
-    no: "01",
     name: "Monés Guesthouse",
     url: "https://mones.gr",
     year: "2025",
@@ -54,7 +55,6 @@ export const projects: Project[] = [
   },
   {
     slug: "meteora-brewing",
-    no: "02",
     name: "Meteora Brewing",
     url: "https://meteorabrewing.gr",
     year: "2025",
@@ -85,7 +85,7 @@ export const projects: Project[] = [
   },
   {
     slug: "meteora-ebike",
-    no: "03",
+    hidden: true, // not production-ready yet (SMED-33)
     name: "Meteora e-Bike",
     url: "https://meteoraebike.com",
     year: "2024",
@@ -115,7 +115,6 @@ export const projects: Project[] = [
   },
   {
     slug: "xenicon",
-    no: "04",
     name: "Xenicon",
     year: "2025",
     status: "live",
@@ -144,7 +143,6 @@ export const projects: Project[] = [
   },
   {
     slug: "endostride",
-    no: "05",
     name: "Endostride",
     url: "https://endostride.com",
     year: "2025",
@@ -174,7 +172,6 @@ export const projects: Project[] = [
   },
   {
     slug: "threpsis",
-    no: "06",
     name: "Threpsis",
     year: "2026",
     status: "wip",
@@ -202,5 +199,9 @@ export const projects: Project[] = [
     ],
   },
 ];
+
+export const projects: Project[] = allProjects
+  .filter((p) => !p.hidden)
+  .map((p, i): Project => ({ ...p, no: String(i + 1).padStart(2, "0") }));
 
 export const getProject = (slug: string) => projects.find((p) => p.slug === slug);

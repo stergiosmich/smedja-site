@@ -4,8 +4,6 @@ import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
-import { Header } from "@/components/Header";
-import { Footer } from "@/components/Footer";
 import "../globals.css";
 
 const inter = Inter_Tight({ subsets: ["latin", "greek"], variable: "--font-inter-tight" });
@@ -37,9 +35,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
     <html lang={locale} className={`${inter.variable} ${serif.variable} ${mono.variable} antialiased`}>
       <body className="flex min-h-screen flex-col font-sans">
         <NextIntlClientProvider>
-          <Header />
-          <main className="flex-1">{children}</main>
-          <Footer />
+          {children}
         </NextIntlClientProvider>
       </body>
     </html>

@@ -11,3 +11,12 @@ Site του Smedja studio. Next.js (App Router) + Tailwind 4 + next-intl, deploy
 npm install
 npm run dev
 ```
+
+## Coming soon
+
+Στο `smedja.gr` (και `www`) όλες οι σελίδες δείχνουν τη σελίδα coming soon. Τα URL `*.vercel.app` δείχνουν ολόκληρο το site για preview.
+Για να ανοίξει το κανονικό site: Vercel → Settings → Environment Variables → `SITE_LIVE` = `1` (Production), και μετά Redeploy.
+
+## Κρυφά έργα
+
+Ένα έργο με `hidden: true` στο `src/content/projects.ts` δεν εμφανίζεται πουθενά (τώρα: Meteora e-Bike).

@@ -34,34 +34,71 @@
       "websites": {
         "title": "Websites",
         "body": "Fast, clean sites that bring in customers. Solid SEO, multiple languages, booking and contact forms.",
-        "points": ["Company sites & landing pages", "Multilingual sites", "Booking forms", "SEO & performance"]
+        "points": [
+          "Company sites & landing pages",
+          "Multilingual sites",
+          "Booking forms",
+          "SEO & performance"
+        ]
       },
       "eshops": {
         "title": "E-shops",
         "body": "Online stores that sell. Card payments, shipping, and product management you actually understand.",
-        "points": ["Payments (Stripe, banks)", "Couriers & lockers", "Inventory management", "Bookings & vouchers"]
+        "points": [
+          "Payments (Stripe, banks)",
+          "Couriers & lockers",
+          "Inventory management",
+          "Bookings & vouchers"
+        ]
       },
       "webapps": {
         "title": "Web apps",
         "body": "Tools built around you: management systems, dashboards, platforms with user accounts and AI.",
-        "points": ["Management systems (PMS, CRM)", "Dashboards & reporting", "AI integrations", "Subscriptions & accounts"]
+        "points": [
+          "Management systems (PMS, CRM)",
+          "Dashboards & reporting",
+          "AI integrations",
+          "Subscriptions & accounts"
+        ]
       },
       "mobile": {
         "title": "iOS & Android apps",
         "body": "Mobile apps from a single codebase for iOS and Android, from first prototype to the App Store.",
-        "points": ["iOS & Android", "Push notifications", "Connected to your site", "Store publishing"]
+        "points": [
+          "iOS & Android",
+          "Push notifications",
+          "Connected to your site",
+          "Store publishing"
+        ]
       },
       "care": {
         "title": "Care & support",
         "body": "Updates, backups, content changes and small improvements every month, so you don't have to worry.",
-        "points": ["Security updates", "Backups", "Content changes", "Monthly report"]
+        "points": [
+          "Security updates",
+          "Backups",
+          "Content changes",
+          "Monthly report"
+        ]
       }
     },
     "process": {
-      "discover": { "title": "Discover", "body": "We learn about your business, your customers and what you want to achieve." },
-      "design": { "title": "Design", "body": "Structure, copy and visuals. You see the result before any code is written." },
-      "build": { "title": "Build", "body": "We build on modern technology, with a live preview at every step." },
-      "launch": { "title": "Launch", "body": "It goes live, we train you, and we stay by your side afterwards." }
+      "discover": {
+        "title": "Discover",
+        "body": "We learn about your business, your customers and what you want to achieve."
+      },
+      "design": {
+        "title": "Design",
+        "body": "Structure, copy and visuals. You see the result before any code is written."
+      },
+      "build": {
+        "title": "Build",
+        "body": "We build on modern technology, with a live preview at every step."
+      },
+      "launch": {
+        "title": "Launch",
+        "body": "It goes live, we train you, and we stay by your side afterwards."
+      }
     },
     "noPrices": "Every project is different. Tell us what you need and we'll send you a proposal."
   },
@@ -94,9 +131,18 @@
     "p2": "We use modern tools (Next.js, React, React Native) because they deliver fast, secure sites that rank well on Google and grow with your business.",
     "valuesTitle": "What we believe",
     "values": {
-      "craft": { "title": "Craft, not a production line", "body": "Every project is designed from scratch for your business." },
-      "clear": { "title": "Clear communication", "body": "You always know what's happening, what it costs and when it ships." },
-      "lasting": { "title": "Built to last", "body": "Clean code, proper documentation, easy maintenance." }
+      "craft": {
+        "title": "Craft, not a production line",
+        "body": "Every project is designed from scratch for your business."
+      },
+      "clear": {
+        "title": "Clear communication",
+        "body": "You always know what's happening, what it costs and when it ships."
+      },
+      "lasting": {
+        "title": "Built to last",
+        "body": "Clean code, proper documentation, easy maintenance."
+      }
     },
     "stackTitle": "Tools"
   },
@@ -131,5 +177,11 @@
   "notFound": {
     "title": "Page not found.",
     "home": "Home"
+  },
+  "comingSoon": {
+    "title": "Something is being <em>forged</em>.",
+    "lead": "The new Smedja website is coming soon. In the meantime, if you have a project in mind, drop us a line.",
+    "note": "Websites · E-shops · Web apps · iOS & Android",
+    "switch": "Ελληνικά"
   }
 }
