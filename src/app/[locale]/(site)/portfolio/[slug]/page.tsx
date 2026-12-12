@@ -7,6 +7,8 @@ import { getProject, projects } from "@/content/projects";
 import { ProjectVisual } from "@/components/ProjectVisual";
 import { Eyebrow } from "@/components/Grid";
 import { Cta } from "@/components/sections";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbSchema, pageMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
   return routing.locales.flatMap((locale) => projects.map((p) => ({ locale, slug: p.slug })));
@@ -16,7 +18,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/portfoli
   const { locale, slug } = (await params) as { locale: Locale; slug: string };
   const p = getProject(slug);
   if (!p) return {};
-  return { title: p.name, description: p.summary[locale] };
+  return pageMetadata({ locale, path: `/portfolio/${slug}`, title: `${p.name}: ${p.type[locale]}`, description: p.summary[locale] });
 }
 
 export default async function ProjectPage({ params }: PageProps<"/[locale]/portfolio/[slug]">) {
@@ -30,6 +32,13 @@ export default async function ProjectPage({ params }: PageProps<"/[locale]/portf
 
   return (
     <>
+      <JsonLd
+        data={breadcrumbSchema(locale, [
+          { name: "Smedja", path: "/" },
+          { name: t("title"), path: "/portfolio" },
+          { name: p.name, path: `/portfolio/${p.slug}` },
+        ])}
+      />
       <section className="mx-auto max-w-6xl px-5 pt-12 md:px-8 md:pt-16">
         <Link href="/portfolio" className="font-mono text-xs text-ash hover:text-ink">← {t("back")}</Link>
         <div className="mt-8 grid gap-10 md:grid-cols-[1.5fr_1fr] md:items-end">

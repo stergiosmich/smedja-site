@@ -5,8 +5,17 @@ import { Logo } from "@/components/Logo";
 import { EMAIL } from "@/components/Footer";
 import { Eyebrow, GridBg, Rich } from "@/components/Grid";
 import { ContactForm } from "@/components/ContactForm";
+import { SiteSchema } from "@/components/SiteSchema";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = { robots: { index: false, follow: false } };
+// Indexable on purpose: while the gate is on, smedja.gr serves this page on every
+// path, so it canonicalises to the home URL and lets Google start learning the
+// brand and the domain before launch.
+export async function generateMetadata({ params }: PageProps<"/[locale]/coming-soon">): Promise<Metadata> {
+  const { locale } = (await params) as { locale: Locale };
+  const t = await getTranslations({ locale, namespace: "meta.comingSoon" });
+  return pageMetadata({ locale, path: "/", title: t("title"), description: t("description"), absoluteTitle: true });
+}
 
 export default async function ComingSoon({ params }: PageProps<"/[locale]/coming-soon">) {
   const { locale } = (await params) as { locale: Locale };
@@ -16,6 +25,7 @@ export default async function ComingSoon({ params }: PageProps<"/[locale]/coming
 
   return (
     <div className="relative flex min-h-screen flex-col overflow-hidden">
+      <SiteSchema locale={locale} />
       <GridBg />
       <header className="relative mx-auto flex w-full max-w-6xl items-center justify-between px-5 py-6 md:px-8">
         <Logo className="text-xl" />

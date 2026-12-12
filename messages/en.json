@@ -1,7 +1,31 @@
 {
   "meta": {
-    "title": "Smedja — Websites, e-shops & apps",
-    "description": "Smedja is a digital studio that designs and builds websites, e-shops, web apps and iOS/Android apps for small and growing businesses."
+    "title": "Web Design, E-shop & App Development Studio in Greece | Smedja",
+    "description": "Smedja designs and builds websites, e-shops, iOS/Android apps and business automations for companies in Greece and abroad. Fast sites with solid SEO.",
+    "services": {
+      "title": "Services: websites, e-shops, apps & automation",
+      "description": "Website and e-shop development, web apps, mobile apps, AI automation and ongoing care for small and growing businesses."
+    },
+    "work": {
+      "title": "Work: websites, e-shops & apps",
+      "description": "Websites, e-shops, booking systems and apps we designed and built for businesses in Greece."
+    },
+    "about": {
+      "title": "About the studio",
+      "description": "Smedja is a digital studio in Greece building websites, e-shops and apps. You talk directly to the person building your project."
+    },
+    "contact": {
+      "title": "Contact: get a quote for your website or e-shop",
+      "description": "Tell us what you need, a website, e-shop, app or automation, and we'll send you a proposal within one business day."
+    },
+    "blog": {
+      "title": "Blog: notes on websites, e-shops & SEO",
+      "description": "Practical notes on websites, e-shops, SEO, direct bookings and digital tools for small businesses."
+    },
+    "comingSoon": {
+      "title": "Smedja | Web design, e-shops & apps studio, coming soon",
+      "description": "Smedja is a digital studio in Greece for websites, e-shops, apps and automation. Our new site is on its way. Got a project? Get in touch."
+    }
   },
   "nav": {
     "services": "Services",
@@ -14,9 +38,9 @@
     "close": "Close"
   },
   "home": {
-    "eyebrow": "Digital studio · Greece",
-    "title": "Digital products, <em>forged</em> with care.",
-    "lead": "We design and build websites, e-shops and apps that work as hard as you do. No off-the-shelf templates, nothing unnecessary.",
+    "eyebrow": "Web design & development · Greece",
+    "title": "Websites, e-shops & apps, <em>forged</em> with care.",
+    "lead": "We design and build websites, online stores, apps and automations that work as hard as you do. No off-the-shelf templates, nothing unnecessary.",
     "primary": "Start a project",
     "secondary": "See our work",
     "servicesTitle": "What we build",
@@ -25,11 +49,12 @@
     "workMore": "All work",
     "processTitle": "How we work",
     "ctaTitle": "Got an idea? <em>Let's build it.</em>",
-    "ctaLead": "Tell us what you need and we'll get back to you within one business day."
+    "ctaLead": "Tell us what you need and we'll get back to you within one business day.",
+    "faqTitle": "FAQ"
   },
   "services": {
     "title": "Services",
-    "lead": "From a first landing page to a complete application. Every project starts from what your business needs, not from what's trendy.",
+    "lead": "Website, e-shop and app development plus business automation, from a first landing page to a complete platform. Every project starts from what your business needs, not from what's trendy.",
     "items": {
       "websites": {
         "title": "Websites",
@@ -39,6 +64,30 @@
           "Multilingual sites",
           "Booking forms",
           "SEO & performance"
+        ],
+        "h1": "Website design & development",
+        "metaTitle": "Website design & development for businesses",
+        "metaDescription": "Websites that load fast, bring in customers and rank on Google. Company and multilingual sites, booking forms and SEO from day one.",
+        "intro": "A website isn't a business card. It's your first salesperson, open around the clock. We build sites from scratch for your business, with copy that explains what you do, fast loading on mobile and solid SEO from day one, so people can find you on Google.",
+        "forWho": [
+          "Professionals and businesses that want a serious online presence",
+          "Hotels, guesthouses and restaurants",
+          "Businesses that need a multilingual site",
+          "Anyone with an old, slow site that brings nothing in"
+        ],
+        "faq": [
+          {
+            "q": "How much does a website cost?",
+            "a": "It depends on the pages, languages and features (e.g. bookings). Tell us what you need and we'll send a specific proposal, with no obligation."
+          },
+          {
+            "q": "How long does it take?",
+            "a": "A company site is usually ready in 3 to 6 weeks, depending on how quickly we have copy and photos."
+          },
+          {
+            "q": "Can I edit the content myself?",
+            "a": "Yes. If you want, we set up a simple content editor. Otherwise we handle changes through the care plan."
+          }
         ]
       },
       "eshops": {
@@ -49,6 +98,30 @@
           "Couriers & lockers",
           "Inventory management",
           "Bookings & vouchers"
+        ],
+        "h1": "E-shop development",
+        "metaTitle": "E-shop & online store development",
+        "metaDescription": "Online stores that sell: card payments, couriers and lockers, product and inventory management. E-commerce for small businesses.",
+        "intro": "An online store should make buying easy for your customers and management easy for you. We build e-shops with card payments, courier shipping, coupons and vouchers, and product management you understand without a manual.",
+        "forWho": [
+          "Small businesses and producers who want to sell online",
+          "Physical shops that want a second sales channel",
+          "Breweries, wineries and local products",
+          "Businesses selling experiences, rentals or vouchers"
+        ],
+        "faq": [
+          {
+            "q": "How much does an e-shop cost?",
+            "a": "It depends on the number of products, payment and shipping methods and integrations (e.g. ERP or invoicing). Send us a few lines and we'll send a proposal."
+          },
+          {
+            "q": "Which payment methods are supported?",
+            "a": "Cards via Stripe or Greek banks, Apple Pay and Google Pay, cash on delivery and bank transfer."
+          },
+          {
+            "q": "Does it connect to couriers and invoicing?",
+            "a": "Yes. We connect the store to couriers, lockers and your e-invoicing provider, so you skip the manual work."
+          }
         ]
       },
       "webapps": {
@@ -59,6 +132,26 @@
           "Dashboards & reporting",
           "AI integrations",
           "Subscriptions & accounts"
+        ],
+        "h1": "Web app development",
+        "metaTitle": "Web app & custom software development",
+        "metaDescription": "Custom web apps for businesses: management systems (PMS, CRM), dashboards, platforms with user accounts, subscriptions and AI.",
+        "intro": "When off-the-shelf software doesn't fit how you work, we build a tool around you. Management systems, dashboards with the numbers you care about, platforms with user accounts and subscriptions, with AI built in where it makes sense.",
+        "forWho": [
+          "Businesses running on spreadsheets and email that have outgrown them",
+          "Startups that need an MVP",
+          "Hotels and offices that want their own management system",
+          "Teams that want to put AI to work day to day"
+        ],
+        "faq": [
+          {
+            "q": "What's the difference between a web app and a website?",
+            "a": "A website presents your business. A web app is a tool: it has users, data and features, like bookings, a customer list or reports."
+          },
+          {
+            "q": "Can we start small?",
+            "a": "Yes, and we recommend it. We start with the most useful feature, put it to work and grow it together."
+          }
         ]
       },
       "mobile": {
@@ -69,6 +162,60 @@
           "Push notifications",
           "Connected to your site",
           "Store publishing"
+        ],
+        "h1": "iOS & Android app development",
+        "metaTitle": "iOS & Android app development",
+        "metaDescription": "Mobile apps for iOS and Android from a single codebase: from prototype to publishing on the App Store and Google Play.",
+        "intro": "We build mobile apps with React Native: one codebase for iOS and Android, which means lower cost and faster delivery. We handle design, development, connecting to your site or system, and publishing to the stores.",
+        "forWho": [
+          "Businesses with returning customers (bookings, orders, subscriptions)",
+          "Startups with an app idea",
+          "Anyone who wants push notifications and loyalty",
+          "Teams that need an internal app for staff"
+        ],
+        "faq": [
+          {
+            "q": "Do I need separate apps for iOS and Android?",
+            "a": "No. With React Native we write one codebase that runs on both, with the look and speed of a native app."
+          },
+          {
+            "q": "Do you handle store publishing?",
+            "a": "Yes, from the developer account to approval by Apple and Google."
+          }
+        ]
+      },
+      "automations": {
+        "title": "Automation & AI",
+        "h1": "Business automation & AI",
+        "metaTitle": "Business automation & AI tools",
+        "metaDescription": "Process automation for businesses: system integrations, automatic emails and invoices, AI chatbots and assistants that save hours of work.",
+        "body": "Less manual work: we connect your tools, automate repetitive tasks and add AI where it actually helps.",
+        "points": [
+          "System integrations & APIs",
+          "Automatic emails & alerts",
+          "AI chatbots & assistants",
+          "Reports without spreadsheets"
+        ],
+        "intro": "How many hours a week go into copying data, answering the same emails and updating spreadsheets? We connect the tools you already use (site, e-shop, email, accounting, bookings), automate repetitive tasks and add AI where it genuinely saves time.",
+        "forWho": [
+          "Businesses doing the same manual work every day",
+          "Hotels with several booking channels",
+          "E-shops that want automatic invoicing and shipping",
+          "Teams that want an AI assistant for customers or internal use"
+        ],
+        "faq": [
+          {
+            "q": "What can be automated?",
+            "a": "Almost anything repetitive: entering orders and bookings, sending confirmations, issuing invoices, updating stock, reports and answers to common questions."
+          },
+          {
+            "q": "Do I need to change the software I use?",
+            "a": "Usually not. We connect your existing tools and only suggest a change where it really pays off."
+          },
+          {
+            "q": "Is it safe to use AI with my data?",
+            "a": "We work with providers that don't train models on your data, and each automation only gets access to what it needs."
+          }
         ]
       },
       "care": {
@@ -79,6 +226,21 @@
           "Backups",
           "Content changes",
           "Monthly report"
+        ],
+        "h1": "Website maintenance & support",
+        "metaTitle": "Website & e-shop maintenance",
+        "metaDescription": "Monthly website and e-shop maintenance: security updates, backups, content changes, performance and SEO monitoring.",
+        "intro": "A site needs care to stay fast, secure and up to date. With the monthly care plan we handle updates, backups, content changes and small improvements, and send you a report of what was done.",
+        "forWho": [
+          "Anyone without time to look after their site",
+          "E-shops that can't afford downtime",
+          "Businesses with a site from another developer that needs care"
+        ],
+        "faq": [
+          {
+            "q": "Do you take on sites built by someone else?",
+            "a": "Yes, after we review it first. If it isn't worth maintaining, we'll tell you honestly."
+          }
         ]
       }
     },
@@ -100,7 +262,12 @@
         "body": "It goes live, we train you, and we stay by your side afterwards."
       }
     },
-    "noPrices": "Every project is different. Tell us what you need and we'll send you a proposal."
+    "noPrices": "Every project is different. Tell us what you need and we'll send you a proposal.",
+    "more": "Learn more",
+    "included": "What's included",
+    "forWho": "Who it's for",
+    "faq": "FAQ",
+    "others": "Other services"
   },
   "work": {
     "title": "Work",
@@ -158,7 +325,8 @@
       "eshop": "E-shop",
       "webapp": "Web app",
       "mobile": "Mobile app",
-      "other": "Something else"
+      "other": "Something else",
+      "automation": "Automation / AI"
     },
     "message": "Message",
     "messagePlaceholder": "What would you like us to build?",
@@ -181,7 +349,21 @@
   "comingSoon": {
     "title": "Something is being <em>forged</em>.",
     "lead": "The new Smedja website is coming soon. In the meantime, if you have a project in mind, drop us a line.",
-    "note": "Websites · E-shops · Web apps · iOS & Android",
+    "note": "Websites · E-shops · Apps · Automation",
     "switch": "Ελληνικά"
-  }
+  },
+  "faqHome": [
+    {
+      "q": "Where do you work?",
+      "a": "All over Greece and abroad. Most projects run online, with video calls and a live preview at every step."
+    },
+    {
+      "q": "How much does a website or e-shop cost?",
+      "a": "Every project is different. Tell us what you need and we'll send a specific proposal within one business day."
+    },
+    {
+      "q": "Will my site show up on Google?",
+      "a": "Every site ships with technical SEO, fast loading, a sitemap and Google Search Console set up. Rankings build over time, with good content and reviews."
+    }
+  ]
 }

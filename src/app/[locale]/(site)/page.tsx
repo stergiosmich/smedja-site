@@ -1,11 +1,19 @@
+import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { pageMetadata } from "@/lib/seo";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import { projects } from "@/content/projects";
 import { Eyebrow, GridBg, Rich } from "@/components/Grid";
 import { SpecCycler } from "@/components/SpecCycler";
 import { ProjectCard } from "@/components/ProjectCard";
-import { Cta, Process, SERVICE_KEYS } from "@/components/sections";
+import { Cta, Faq, Process, SERVICE_KEYS } from "@/components/sections";
+
+export async function generateMetadata({ params }: PageProps<"/[locale]">): Promise<Metadata> {
+  const { locale } = (await params) as { locale: Locale };
+  const t = await getTranslations({ locale, namespace: "meta" });
+  return pageMetadata({ locale, path: "/", title: t("title"), description: t("description"), absoluteTitle: true });
+}
 
 export default async function Home({ params }: PageProps<"/[locale]">) {
   const { locale } = (await params) as { locale: Locale };
@@ -58,7 +66,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
         <ul className="mt-10 border-t border-ink">
           {SERVICE_KEYS.map((k, i) => (
             <li key={k}>
-              <Link href={`/services#${k}`} className="group grid grid-cols-[3rem_1fr] items-baseline gap-4 border-b border-line py-6 md:grid-cols-[4rem_1fr_1.2fr]">
+              <Link href={`/services/${k}`} className="group grid grid-cols-[3rem_1fr] items-baseline gap-4 border-b border-line py-6 md:grid-cols-[4rem_1fr_1.2fr]">
                 <span className="font-mono text-xs text-ash">0{i + 1}</span>
                 <span className="text-2xl font-medium tracking-tight transition-colors group-hover:text-ember md:text-3xl">
                   {t(`services.items.${k}.title`)}
@@ -88,6 +96,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
       </section>
 
       <Process />
+      <Faq title={t("home.faqTitle")} items={t.raw("faqHome") as { q: string; a: string }[]} />
       <Cta />
     </>
   );

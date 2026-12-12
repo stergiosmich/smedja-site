@@ -2,7 +2,7 @@ import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { Eyebrow, Rich } from "./Grid";
 
-export const SERVICE_KEYS = ["websites", "eshops", "webapps", "mobile", "care"] as const;
+export const SERVICE_KEYS = ["websites", "eshops", "webapps", "mobile", "automations", "care"] as const;
 export const PROCESS_KEYS = ["discover", "design", "build", "launch"] as const;
 
 export async function Process() {
@@ -52,6 +52,22 @@ export function PageHead({ eyebrow, title, lead }: { eyebrow: string; title: str
         <h1 className="mt-4 text-5xl font-semibold leading-[1] tracking-[-0.045em] md:text-7xl">{title}</h1>
         {lead && <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink/70 md:text-xl">{lead}</p>}
       </div>
+    </section>
+  );
+}
+
+export function Faq({ title, items }: { title: string; items: { q: string; a: string }[] }) {
+  return (
+    <section className="mx-auto max-w-6xl px-5 py-20 md:px-8">
+      <h2 className="text-3xl font-semibold tracking-tight md:text-4xl">{title}</h2>
+      <dl className="mt-10 border-t border-ink">
+        {items.map((it) => (
+          <div key={it.q} className="grid gap-3 border-b border-line py-6 md:grid-cols-[1fr_1.4fr] md:gap-10">
+            <dt className="text-lg font-medium">{it.q}</dt>
+            <dd className="leading-relaxed text-ink/70">{it.a}</dd>
+          </div>
+        ))}
+      </dl>
     </section>
   );
 }

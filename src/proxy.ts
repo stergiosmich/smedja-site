@@ -18,7 +18,10 @@ export default function proxy(req: NextRequest) {
     url.pathname = `/${locale}/coming-soon`;
     return NextResponse.rewrite(url);
   }
-  return intl(req);
+  const res = intl(req);
+  // Preview/deployment URLs duplicate the real site: keep them out of Google.
+  if (host.endsWith(".vercel.app")) res.headers.set("X-Robots-Tag", "noindex, nofollow");
+  return res;
 }
 
 export const config = {
